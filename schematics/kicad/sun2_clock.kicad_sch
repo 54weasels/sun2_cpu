@@ -36301,6 +36301,16 @@
 		)
 		(uuid "c4ceebce-cd1e-4e99-8dbd-490d06c9450a")
 	)
+	(label "SACK\\"
+		(at 167.64 129.54 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c72e1f2b-cbcf-47a3-8828-f9336c049641")
+	)
 	(label "P.A9"
 		(at 238.76 119.38 0)
 		(effects
@@ -36422,6 +36432,16 @@
 			(justify right bottom)
 		)
 		(uuid "e4ea86bd-6a8e-4f88-b5f4-d0294d061ace")
+	)
+	(label "SAS\\"
+		(at 166.37 132.08 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e6d90f1e-c184-43b4-8d00-05b13d3d472a")
 	)
 	(label "GND"
 		(at 222.25 104.14 180)
@@ -37214,17 +37234,6 @@
 		)
 		(uuid "7a51d9b7-f762-43a1-b74f-f1fd6553b280")
 	)
-	(hierarchical_label "SACK\\"
-		(shape input)
-		(at 167.64 129.54 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "7b917c05-793f-4ecd-8060-969206729de3")
-	)
 	(hierarchical_label "PROTERR\\"
 		(shape input)
 		(at 59.69 160.02 180)
@@ -37301,17 +37310,6 @@
 			(justify right)
 		)
 		(uuid "a503b08e-6680-4e8b-810c-f8f2107688c6")
-	)
-	(hierarchical_label "SAS\\"
-		(shape input)
-		(at 166.37 132.08 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "add6359b-d67a-48f4-8045-a4279133a425")
 	)
 	(hierarchical_label "SYSB"
 		(shape input)
