@@ -1402,6 +1402,131 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:VCC"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "VCC"
+				(at 0 3.556 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"VCC\""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "VCC_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "VCC_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "sun2:2168"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -61192,19 +61317,6 @@
 		)
 		(uuid "7160bd94-99c7-4ec7-89e6-145cf4412208")
 	)
-	(text "TODO"
-		(exclude_from_sim no)
-		(at 211.836 99.314 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-				(color 255 0 15 1)
-			)
-		)
-		(uuid "85d6c393-aeed-4434-948c-2594b42898cc")
-	)
 	(text "CONTEXT REGISTER"
 		(exclude_from_sim no)
 		(at 98.044 14.478 0)
@@ -61692,6 +61804,10 @@
 	(no_connect
 		(at 162.56 167.64)
 		(uuid "7dcd6ce4-996e-4f88-8ffc-66eeb6f60839")
+	)
+	(no_connect
+		(at 208.28 100.33)
+		(uuid "8cb6066e-a039-4813-a425-3f8cb91b3607")
 	)
 	(no_connect
 		(at 50.8 62.23)
@@ -64430,6 +64546,16 @@
 		)
 		(uuid "7e10f151-ac72-4c3a-b7a1-1a27bbe55e42")
 	)
+	(wire
+		(pts
+			(xy 38.1 43.18) (xy 38.1 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f1a407b-e9e0-41bc-8df9-9f1ef984a7d2")
+	)
 	(bus
 		(pts
 			(xy 172.72 92.71) (xy 172.72 96.52)
@@ -66581,16 +66707,6 @@
 		)
 		(uuid "2057afc5-69c2-42c7-97e3-d869d9cf550e")
 	)
-	(label "TYPE1"
-		(at 147.32 152.4 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "21ae4f6d-b31b-4ec2-86b2-b630e9749d39")
-	)
 	(label "GND"
 		(at 165.1 62.23 270)
 		(effects
@@ -66811,16 +66927,6 @@
 		)
 		(uuid "3b177c35-a138-48dd-9994-57a0c7a48645")
 	)
-	(label "TYPE0"
-		(at 256.54 113.03 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "3b81b675-8569-4cea-89d0-c04053e5c0e7")
-	)
 	(label "IA22"
 		(at 151.13 76.2 0)
 		(effects
@@ -67011,16 +67117,6 @@
 		)
 		(uuid "48fa38d3-f1a4-499d-b0e4-5f77e2a3d062")
 	)
-	(label "TYPE1"
-		(at 256.54 115.57 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "4a02c238-0641-4171-ae4f-a8ee2f007de8")
-	)
 	(label "VCC"
 		(at 288.29 62.23 270)
 		(effects
@@ -67110,16 +67206,6 @@
 			(justify right bottom)
 		)
 		(uuid "54796a5d-7fdc-43be-83a5-0ecaa55681df")
-	)
-	(label "TYPE0"
-		(at 162.56 160.02 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "58d861cc-2ee6-4c3e-a4c4-ee85dca6b5e9")
 	)
 	(label "IA19"
 		(at 170.18 78.74 0)
@@ -67561,16 +67647,6 @@
 		)
 		(uuid "7b905de1-d718-406d-96b3-c4575ac978ae")
 	)
-	(label "TYPE0"
-		(at 147.32 154.94 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "7dc8e793-2af5-4312-b545-615b08a21915")
-	)
 	(label "IA22"
 		(at 207.01 52.07 180)
 		(effects
@@ -67640,16 +67716,6 @@
 			(justify right bottom)
 		)
 		(uuid "867e7358-86c2-4cb4-abae-cc77bfe56824")
-	)
-	(label "TYPE1"
-		(at 162.56 157.48 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "882ff18d-3358-4084-a239-3bc1db95ac5b")
 	)
 	(label "IA16"
 		(at 147.32 99.06 180)
@@ -69224,6 +69290,50 @@
 			)
 		)
 	)
+	(global_label "TYPE0"
+		(shape output)
+		(at 162.56 160.02 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "254eced8-207b-4ca9-86ca-49648a78d8bd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 171.2299 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "TYPE1"
+		(shape input)
+		(at 256.54 115.57 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "258b4aa5-991f-48f4-b24d-12d4920e5eae")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 247.8701 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "P.D[0..15]"
 		(shape bidirectional)
 		(at 173.99 92.71 0)
@@ -69259,6 +69369,28 @@
 		(uuid "32e5b0a4-37ad-4e4e-9365-a9353ce0241d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 18.6048 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "TYPE0"
+		(shape input)
+		(at 256.54 113.03 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3304569e-4ae0-43ee-a023-06b0f3809bb0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 247.8701 113.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -69512,6 +69644,50 @@
 	)
 	(global_label "TYPE1"
 		(shape output)
+		(at 162.56 157.48 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "79a5359f-7dd1-4bb4-8d08-3dac9f43c7cb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 171.2299 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "TYPE0"
+		(shape input)
+		(at 147.32 154.94 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9823f378-9587-4bce-9ad0-47c0d34b51af")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 138.6501 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "TYPE1"
+		(shape output)
 		(at 255.27 78.74 0)
 		(fields_autoplaced yes)
 		(effects
@@ -69677,6 +69853,28 @@
 		(uuid "d8e3daaa-76b3-4b1c-a091-6dfc0f47f415")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 17.5162 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "TYPE1"
+		(shape input)
+		(at 147.32 152.4 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "dcb80474-3bdf-4023-94fa-3716d8157f46")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 138.6501 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -69883,6 +70081,17 @@
 			(justify left)
 		)
 		(uuid "6759fd06-5fa8-4f03-97b1-7006ff55765f")
+	)
+	(hierarchical_label "PROTERR\\"
+		(shape output)
+		(at 208.28 97.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8ead7eb5-29c8-4406-bff7-82c3b616233f")
 	)
 	(hierarchical_label "WR.DIAG\\"
 		(shape output)
@@ -72589,6 +72798,72 @@
 			(project ""
 				(path "/67ee2072-0b57-4a50-8537-b17b5f651e89/ecd7f6d8-851f-4bf4-a445-bd7a2a0bfdc8"
 					(reference "#PWR013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 38.1 43.18 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "eacc5055-a034-4657-b1b9-5afe0e5eecf2")
+		(property "Reference" "#PWR041"
+			(at 38.1 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "VCC"
+			(at 38.1 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 38.1 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
+			(at 38.1 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c567a913-3cb0-452c-9826-1f638a7c8f9e")
+		)
+		(instances
+			(project ""
+				(path "/67ee2072-0b57-4a50-8537-b17b5f651e89/ecd7f6d8-851f-4bf4-a445-bd7a2a0bfdc8"
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)

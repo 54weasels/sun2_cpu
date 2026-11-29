@@ -66,6 +66,12 @@
 		(uuid "a95b9b5b-3285-4708-9706-3e7c3bd71f50")
 	)
 	(junction
+		(at 67.31 137.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bbaf6955-e169-46bd-b664-e44c79fd2ad7")
+	)
+	(junction
 		(at 72.39 124.46)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1079,6 +1085,16 @@
 	)
 	(wire
 		(pts
+			(xy 67.31 137.16) (xy 67.31 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "541aaec8-5068-4898-a8bf-51da3bc21edd")
+	)
+	(wire
+		(pts
 			(xy 58.42 133.35) (xy 76.2 133.35)
 		)
 		(stroke
@@ -1596,6 +1612,16 @@
 			(type default)
 		)
 		(uuid "8c2a9a16-2052-44b4-bd6d-845b252e213d")
+	)
+	(wire
+		(pts
+			(xy 67.31 137.16) (xy 76.2 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d577c97-bcce-4f02-bf77-ebd16981f5a2")
 	)
 	(wire
 		(pts
@@ -2219,7 +2245,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 63.5) (xy 67.31 186.69)
+			(xy 67.31 63.5) (xy 67.31 137.16)
 		)
 		(stroke
 			(width 0)
@@ -6215,6 +6241,16 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(pin "PROTERR\\" output
+			(at 76.2 137.16 180)
+			(uuid "cf90e9ec-3bc5-494a-92a6-8ede1c425483")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances

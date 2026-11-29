@@ -111191,7 +111191,7 @@
 					)
 				)
 			)
-			(pin input inverted
+			(pin output inverted
 				(at 7.62 -29.21 180)
 				(length 2.54)
 				(name "AEN"

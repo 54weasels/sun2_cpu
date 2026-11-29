@@ -34477,6 +34477,10 @@
 		(uuid "028f8d7d-8d25-4cb3-91c9-ea679036bae1")
 	)
 	(no_connect
+		(at 236.22 43.18)
+		(uuid "0e5b06b5-742c-4ff9-9b2b-37e2bf933383")
+	)
+	(no_connect
 		(at 227.33 156.21)
 		(uuid "10d72723-e0ae-416d-b2dc-e2b68ab77f40")
 	)
@@ -34501,8 +34505,16 @@
 		(uuid "a1a9ea22-7d94-4ab5-82ce-e15bb43d1fd4")
 	)
 	(no_connect
+		(at 236.22 40.64)
+		(uuid "a25ee522-52f8-459d-bb9a-c6a20c6f3f11")
+	)
+	(no_connect
 		(at 193.04 48.26)
 		(uuid "af91e007-55c2-4dc3-ab07-1eee74a2e0a2")
+	)
+	(no_connect
+		(at 147.32 68.58)
+		(uuid "b429744b-d6b4-450c-8d08-7c309fd9b48b")
 	)
 	(no_connect
 		(at 138.43 129.54)
@@ -34513,12 +34525,28 @@
 		(uuid "c8421b69-f54b-443c-8cda-973fb1b38e53")
 	)
 	(no_connect
+		(at 236.22 35.56)
+		(uuid "c9f186da-0797-4ac9-9b07-fdfa3f35c290")
+	)
+	(no_connect
+		(at 236.22 33.02)
+		(uuid "daa26a9b-717d-4c90-8378-c15a26105d18")
+	)
+	(no_connect
 		(at 138.43 152.4)
 		(uuid "deb70f8f-4e8d-42f2-be1f-a7f35ce34c56")
 	)
 	(no_connect
 		(at 242.57 158.75)
 		(uuid "def2a940-044a-4e94-9651-0b583788f592")
+	)
+	(no_connect
+		(at 236.22 45.72)
+		(uuid "ea183f71-b80b-4f6d-bc89-03f31df300d4")
+	)
+	(no_connect
+		(at 236.22 38.1)
+		(uuid "f52eec92-52f5-4739-a54c-23665cb94e9d")
 	)
 	(no_connect
 		(at 193.04 50.8)
@@ -35876,7 +35904,7 @@
 		)
 		(uuid "3ea63fb0-2527-486a-8c14-65b22f37c9f8")
 	)
-	(label "XREQ"
+	(label "XREQ\\"
 		(at 165.1 137.16 180)
 		(effects
 			(font
