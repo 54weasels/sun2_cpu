@@ -52911,7 +52911,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "U"
-			(at 1.27 -2.286 0)
+			(at 1.27 -2.794 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -52919,7 +52919,7 @@
 			)
 		)
 		(property "Value" "7406"
-			(at 0 0 0)
+			(at 3.81 -7.112 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -53001,7 +53001,7 @@
 					)
 				)
 			)
-			(pin output inverted
+			(pin open_collector inverted
 				(at 6.35 -5.08 180)
 				(length 2.54)
 				(name ""
@@ -53051,7 +53051,7 @@
 					)
 				)
 			)
-			(pin output inverted
+			(pin open_collector inverted
 				(at 6.35 -5.08 180)
 				(length 2.54)
 				(name ""
@@ -53101,7 +53101,7 @@
 					)
 				)
 			)
-			(pin output inverted
+			(pin open_collector inverted
 				(at 6.35 -5.08 180)
 				(length 2.54)
 				(name ""
@@ -53151,7 +53151,7 @@
 					)
 				)
 			)
-			(pin output inverted
+			(pin open_collector inverted
 				(at 6.35 -5.08 180)
 				(length 2.54)
 				(name ""
@@ -53201,7 +53201,7 @@
 					)
 				)
 			)
-			(pin output inverted
+			(pin open_collector inverted
 				(at 6.35 -5.08 180)
 				(length 2.54)
 				(name ""
@@ -53251,7 +53251,7 @@
 					)
 				)
 			)
-			(pin output inverted
+			(pin open_collector inverted
 				(at 6.35 -5.08 180)
 				(length 2.54)
 				(name ""
@@ -53315,7 +53315,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "U"
-			(at 1.27 -2.286 0)
+			(at 1.27 -2.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -53323,7 +53323,7 @@
 			)
 		)
 		(property "Value" "7407"
-			(at 0 0 0)
+			(at 3.556 -7.366 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -53405,7 +53405,7 @@
 					)
 				)
 			)
-			(pin output line
+			(pin open_collector line
 				(at 6.35 -5.08 180)
 				(length 2.54)
 				(name ""
@@ -53455,7 +53455,7 @@
 					)
 				)
 			)
-			(pin output line
+			(pin open_collector line
 				(at 6.35 -5.08 180)
 				(length 2.54)
 				(name ""
@@ -53505,7 +53505,7 @@
 					)
 				)
 			)
-			(pin output line
+			(pin open_collector line
 				(at 6.35 -5.08 180)
 				(length 2.54)
 				(name ""
@@ -53555,7 +53555,7 @@
 					)
 				)
 			)
-			(pin output line
+			(pin open_collector line
 				(at 6.35 -5.08 180)
 				(length 2.54)
 				(name ""
@@ -53605,7 +53605,7 @@
 					)
 				)
 			)
-			(pin output line
+			(pin open_collector line
 				(at 6.35 -5.08 180)
 				(length 2.54)
 				(name ""
@@ -53655,7 +53655,7 @@
 					)
 				)
 			)
-			(pin output line
+			(pin open_collector line
 				(at 6.35 -5.08 180)
 				(length 2.54)
 				(name ""
@@ -183361,7 +183361,7 @@
 				)
 			)
 		)
-		(property "Value" "Connector 2x30"
+		(property "Value" "P2 CPU side"
 			(at 0 0 0)
 			(effects
 				(font
@@ -183397,10 +183397,10 @@
 			)
 		)
 		(symbol "Connector_2x30_1_1"
-			(pin unspecified line
-				(at -3.81 -3.81 0)
+			(pin input line
+				(at -8.89 -3.81 0)
 				(length 2.54)
-				(name ""
+				(name "A09"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -183415,10 +183415,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -6.35 0)
+			(pin input line
+				(at -8.89 -6.35 0)
 				(length 2.54)
-				(name ""
+				(name "A19"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -183433,10 +183433,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -8.89 0)
+			(pin input line
+				(at -8.89 -8.89 0)
 				(length 2.54)
-				(name ""
+				(name "CAS\\"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -183451,10 +183451,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -11.43 0)
+			(pin open_collector line
+				(at -8.89 -11.43 0)
 				(length 2.54)
-				(name ""
+				(name "WAIT\\"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -183469,10 +183469,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -13.97 0)
+			(pin input line
+				(at -8.89 -13.97 0)
 				(length 2.54)
-				(name ""
+				(name "DI00"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -183487,10 +183487,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -16.51 0)
+			(pin input line
+				(at -8.89 -16.51 0)
 				(length 2.54)
-				(name ""
+				(name "DI01"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -183505,10 +183505,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -19.05 0)
+			(pin input line
+				(at -8.89 -19.05 0)
 				(length 2.54)
-				(name ""
+				(name "A01"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -183523,10 +183523,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -21.59 0)
+			(pin input line
+				(at -8.89 -21.59 0)
 				(length 2.54)
-				(name ""
+				(name "DI02"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -183541,10 +183541,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -24.13 0)
+			(pin input line
+				(at -8.89 -24.13 0)
 				(length 2.54)
-				(name ""
+				(name "DI03"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -183559,10 +183559,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -26.67 0)
+			(pin input line
+				(at -8.89 -26.67 0)
 				(length 2.54)
-				(name ""
+				(name "A02"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -183577,10 +183577,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -29.21 0)
+			(pin input line
+				(at -8.89 -29.21 0)
 				(length 2.54)
-				(name ""
+				(name "DI04"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -183595,10 +183595,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -31.75 0)
+			(pin input line
+				(at -8.89 -31.75 0)
 				(length 2.54)
-				(name ""
+				(name "DI05"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -183613,10 +183613,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -34.29 0)
+			(pin input line
+				(at -8.89 -34.29 0)
 				(length 2.54)
-				(name ""
+				(name "A03"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -183631,10 +183631,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -36.83 0)
+			(pin input line
+				(at -8.89 -36.83 0)
 				(length 2.54)
-				(name ""
+				(name "DI06"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -183649,10 +183649,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -39.37 0)
+			(pin input line
+				(at -8.89 -39.37 0)
 				(length 2.54)
-				(name ""
+				(name "DI07"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -183667,10 +183667,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -41.91 0)
+			(pin input line
+				(at -8.89 -41.91 0)
 				(length 2.54)
-				(name ""
+				(name "A04"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -183685,10 +183685,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -44.45 0)
+			(pin input line
+				(at -8.89 -44.45 0)
 				(length 2.54)
-				(name ""
+				(name "DIL"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -183703,10 +183703,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -46.99 0)
+			(pin input line
+				(at -8.89 -46.99 0)
 				(length 2.54)
-				(name ""
+				(name "DIU"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -183721,10 +183721,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -49.53 0)
+			(pin input line
+				(at -8.89 -49.53 0)
 				(length 2.54)
-				(name ""
+				(name "A05"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -183739,10 +183739,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -52.07 0)
+			(pin input line
+				(at -8.89 -52.07 0)
 				(length 2.54)
-				(name ""
+				(name "DI08"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -183757,10 +183757,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -54.61 0)
+			(pin input line
+				(at -8.89 -54.61 0)
 				(length 2.54)
-				(name ""
+				(name "DI09"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -183775,10 +183775,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -57.15 0)
+			(pin input line
+				(at -8.89 -57.15 0)
 				(length 2.54)
-				(name ""
+				(name "A06"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -183793,10 +183793,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -59.69 0)
+			(pin input line
+				(at -8.89 -59.69 0)
 				(length 2.54)
-				(name ""
+				(name "DI10"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -183811,10 +183811,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -62.23 0)
+			(pin input line
+				(at -8.89 -62.23 0)
 				(length 2.54)
-				(name ""
+				(name "DI11"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -183829,10 +183829,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -64.77 0)
+			(pin input line
+				(at -8.89 -64.77 0)
 				(length 2.54)
-				(name ""
+				(name "A07"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -183847,10 +183847,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -67.31 0)
+			(pin input line
+				(at -8.89 -67.31 0)
 				(length 2.54)
-				(name ""
+				(name "DI12"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -183865,10 +183865,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -69.85 0)
+			(pin input line
+				(at -8.89 -69.85 0)
 				(length 2.54)
-				(name ""
+				(name "DI13"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -183883,10 +183883,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -72.39 0)
+			(pin input line
+				(at -8.89 -72.39 0)
 				(length 2.54)
-				(name ""
+				(name "A08"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -183901,10 +183901,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -74.93 0)
+			(pin input line
+				(at -8.89 -74.93 0)
 				(length 2.54)
-				(name ""
+				(name "DI14"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -183919,10 +183919,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -77.47 0)
+			(pin input line
+				(at -8.89 -77.47 0)
 				(length 2.54)
-				(name ""
+				(name "DI15"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -183937,10 +183937,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -3.81 180)
+			(pin input line
+				(at 8.89 -3.81 180)
 				(length 2.54)
-				(name ""
+				(name "A18"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -183955,10 +183955,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -6.35 180)
+			(pin input line
+				(at 8.89 -6.35 180)
 				(length 2.54)
-				(name ""
+				(name "A20"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -183973,10 +183973,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -8.89 180)
+			(pin input line
+				(at 8.89 -8.89 180)
 				(length 2.54)
-				(name ""
+				(name "RAS\\"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -183991,10 +183991,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -11.43 180)
+			(pin input line
+				(at 8.89 -11.43 180)
 				(length 2.54)
-				(name ""
+				(name "WEL\\"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184009,10 +184009,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -13.97 180)
+			(pin tri_state line
+				(at 8.89 -13.97 180)
 				(length 2.54)
-				(name ""
+				(name "DO00"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184027,10 +184027,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -16.51 180)
+			(pin tri_state line
+				(at 8.89 -16.51 180)
 				(length 2.54)
-				(name ""
+				(name "DO01"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184045,10 +184045,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -19.05 180)
+			(pin input line
+				(at 8.89 -19.05 180)
 				(length 2.54)
-				(name ""
+				(name "A21"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184063,10 +184063,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -21.59 180)
+			(pin tri_state line
+				(at 8.89 -21.59 180)
 				(length 2.54)
-				(name ""
+				(name "DO02"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184081,10 +184081,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -24.13 180)
+			(pin tri_state line
+				(at 8.89 -24.13 180)
 				(length 2.54)
-				(name ""
+				(name "DO03"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184099,10 +184099,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -26.67 180)
+			(pin input line
+				(at 8.89 -26.67 180)
 				(length 2.54)
-				(name ""
+				(name "A22"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184117,10 +184117,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -29.21 180)
+			(pin tri_state line
+				(at 8.89 -29.21 180)
 				(length 2.54)
-				(name ""
+				(name "DO04"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184135,10 +184135,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -31.75 180)
+			(pin tri_state line
+				(at 8.89 -31.75 180)
 				(length 2.54)
-				(name ""
+				(name "DO05"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184153,10 +184153,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -34.29 180)
+			(pin input line
+				(at 8.89 -34.29 180)
 				(length 2.54)
-				(name ""
+				(name "REFR\\"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184171,10 +184171,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -36.83 180)
+			(pin tri_state line
+				(at 8.89 -36.83 180)
 				(length 2.54)
-				(name ""
+				(name "DO06"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184189,10 +184189,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -39.37 180)
+			(pin tri_state line
+				(at 8.89 -39.37 180)
 				(length 2.54)
-				(name ""
+				(name "DO07"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184207,10 +184207,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -41.91 180)
+			(pin power_in line
+				(at 8.89 -41.91 180)
 				(length 2.54)
-				(name ""
+				(name "GND"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184225,10 +184225,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -44.45 180)
+			(pin tri_state line
+				(at 8.89 -44.45 180)
 				(length 2.54)
-				(name ""
+				(name "DOL"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184243,10 +184243,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -46.99 180)
+			(pin tri_state line
+				(at 8.89 -46.99 180)
 				(length 2.54)
-				(name ""
+				(name "DOU"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184261,10 +184261,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -49.53 180)
+			(pin power_in line
+				(at 8.89 -49.53 180)
 				(length 2.54)
-				(name ""
+				(name "GND"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184279,10 +184279,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -52.07 180)
+			(pin tri_state line
+				(at 8.89 -52.07 180)
 				(length 2.54)
-				(name ""
+				(name "DO08"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184297,10 +184297,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -54.61 180)
+			(pin tri_state line
+				(at 8.89 -54.61 180)
 				(length 2.54)
-				(name ""
+				(name "DO09"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184315,10 +184315,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -57.15 180)
+			(pin power_in line
+				(at 8.89 -57.15 180)
 				(length 2.54)
-				(name ""
+				(name "GND"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184333,10 +184333,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -59.69 180)
+			(pin tri_state line
+				(at 8.89 -59.69 180)
 				(length 2.54)
-				(name ""
+				(name "DO10"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184351,10 +184351,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -62.23 180)
+			(pin tri_state line
+				(at 8.89 -62.23 180)
 				(length 2.54)
-				(name ""
+				(name "DO11"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184369,10 +184369,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -64.77 180)
+			(pin input line
+				(at 8.89 -64.77 180)
 				(length 2.54)
-				(name ""
+				(name "R/W\\"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184387,10 +184387,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -67.31 180)
+			(pin tri_state line
+				(at 8.89 -67.31 180)
 				(length 2.54)
-				(name ""
+				(name "DO12"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184405,10 +184405,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -69.85 180)
+			(pin tri_state line
+				(at 8.89 -69.85 180)
 				(length 2.54)
-				(name ""
+				(name "DO13"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184423,10 +184423,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -72.39 180)
+			(pin input line
+				(at 8.89 -72.39 180)
 				(length 2.54)
-				(name ""
+				(name "WEU\\"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184441,10 +184441,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -74.93 180)
+			(pin tri_state line
+				(at 8.89 -74.93 180)
 				(length 2.54)
-				(name ""
+				(name "DO14"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184459,10 +184459,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -77.47 180)
+			(pin tri_state line
+				(at 8.89 -77.47 180)
 				(length 2.54)
-				(name ""
+				(name "DO15"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184492,7 +184492,7 @@
 				)
 			)
 		)
-		(property "Value" "2x43 connector"
+		(property "Value" "P1 CPU side"
 			(at 0 0 0)
 			(effects
 				(font
@@ -184528,10 +184528,10 @@
 			)
 		)
 		(symbol "Connector_2x43_1_1"
-			(pin unspecified line
-				(at -3.81 -5.08 0)
+			(pin power_in line
+				(at -10.16 -5.08 0)
 				(length 2.54)
-				(name ""
+				(name "GND"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184546,10 +184546,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -7.62 0)
+			(pin power_in line
+				(at -10.16 -7.62 0)
 				(length 2.54)
-				(name ""
+				(name "+5V"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184564,10 +184564,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -10.16 0)
+			(pin power_in line
+				(at -10.16 -10.16 0)
 				(length 2.54)
-				(name ""
+				(name "+5V"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184582,10 +184582,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -12.7 0)
+			(pin power_in line
+				(at -10.16 -12.7 0)
 				(length 2.54)
-				(name ""
+				(name "+12V"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184600,8 +184600,8 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -15.24 0)
+			(pin passive line
+				(at -10.16 -15.24 0)
 				(length 2.54)
 				(name ""
 					(effects
@@ -184618,10 +184618,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -17.78 0)
+			(pin power_in line
+				(at -10.16 -17.78 0)
 				(length 2.54)
-				(name ""
+				(name "GND"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184636,10 +184636,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -20.32 0)
+			(pin input line
+				(at -10.16 -20.32 0)
 				(length 2.54)
-				(name ""
+				(name "BCLK\\"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184654,10 +184654,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -22.86 0)
+			(pin output line
+				(at -10.16 -22.86 0)
 				(length 2.54)
-				(name ""
+				(name "BPRN\\"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184672,10 +184672,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -25.4 0)
+			(pin open_collector line
+				(at -10.16 -25.4 0)
 				(length 2.54)
-				(name ""
+				(name "BUSY\\"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184690,10 +184690,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -27.94 0)
+			(pin input line
+				(at -10.16 -27.94 0)
 				(length 2.54)
-				(name ""
+				(name "MRDC\\"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184708,10 +184708,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -30.48 0)
+			(pin input line
+				(at -10.16 -30.48 0)
 				(length 2.54)
-				(name ""
+				(name "IORC\\"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184726,10 +184726,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -33.02 0)
+			(pin tri_state line
+				(at -10.16 -33.02 0)
 				(length 2.54)
-				(name ""
+				(name "XACK\\"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184744,10 +184744,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -35.56 0)
+			(pin input line
+				(at -10.16 -35.56 0)
 				(length 2.54)
-				(name ""
+				(name "LOCK\\"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184762,10 +184762,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -38.1 0)
+			(pin input line
+				(at -10.16 -38.1 0)
 				(length 2.54)
-				(name ""
+				(name "BHEN\\"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184780,10 +184780,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -40.64 0)
+			(pin open_collector line
+				(at -10.16 -40.64 0)
 				(length 2.54)
-				(name ""
+				(name "CBRQ\\"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184798,10 +184798,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -43.18 0)
+			(pin input line
+				(at -10.16 -43.18 0)
 				(length 2.54)
-				(name ""
+				(name "CCLK\\"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184816,10 +184816,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -45.72 0)
+			(pin input line
+				(at -10.16 -45.72 0)
 				(length 2.54)
-				(name ""
+				(name "INTA\\"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184834,10 +184834,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -48.26 0)
+			(pin open_collector line
+				(at -10.16 -48.26 0)
 				(length 2.54)
-				(name ""
+				(name "INT6\\"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184852,10 +184852,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -50.8 0)
+			(pin open_collector line
+				(at -10.16 -50.8 0)
 				(length 2.54)
-				(name ""
+				(name "INT4\\"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184870,10 +184870,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -53.34 0)
+			(pin open_collector line
+				(at -10.16 -53.34 0)
 				(length 2.54)
-				(name ""
+				(name "INT2\\"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184888,10 +184888,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -55.88 0)
+			(pin open_collector line
+				(at -10.16 -55.88 0)
 				(length 2.54)
-				(name ""
+				(name "INT0\\"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184906,10 +184906,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -58.42 0)
+			(pin input line
+				(at -10.16 -58.42 0)
 				(length 2.54)
-				(name ""
+				(name "ADR14"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184924,10 +184924,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -60.96 0)
+			(pin input line
+				(at -10.16 -60.96 0)
 				(length 2.54)
-				(name ""
+				(name "ADR12"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184942,10 +184942,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -63.5 0)
+			(pin input line
+				(at -10.16 -63.5 0)
 				(length 2.54)
-				(name ""
+				(name "ADR10"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184960,10 +184960,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -66.04 0)
+			(pin input line
+				(at -10.16 -66.04 0)
 				(length 2.54)
-				(name ""
+				(name "ADR8"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184978,10 +184978,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -68.58 0)
+			(pin input line
+				(at -10.16 -68.58 0)
 				(length 2.54)
-				(name ""
+				(name "ADR6"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184996,10 +184996,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -71.12 0)
+			(pin input line
+				(at -10.16 -71.12 0)
 				(length 2.54)
-				(name ""
+				(name "ADR4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185014,10 +185014,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -73.66 0)
+			(pin input line
+				(at -10.16 -73.66 0)
 				(length 2.54)
-				(name ""
+				(name "ADR2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185032,10 +185032,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -76.2 0)
+			(pin input line
+				(at -10.16 -76.2 0)
 				(length 2.54)
-				(name ""
+				(name "ADR0"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185050,10 +185050,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -78.74 0)
+			(pin bidirectional line
+				(at -10.16 -78.74 0)
 				(length 2.54)
-				(name ""
+				(name "D14"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185068,10 +185068,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -81.28 0)
+			(pin bidirectional line
+				(at -10.16 -81.28 0)
 				(length 2.54)
-				(name ""
+				(name "D12"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185086,10 +185086,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -83.82 0)
+			(pin bidirectional line
+				(at -10.16 -83.82 0)
 				(length 2.54)
-				(name ""
+				(name "D10"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185104,10 +185104,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -86.36 0)
+			(pin bidirectional line
+				(at -10.16 -86.36 0)
 				(length 2.54)
-				(name ""
+				(name "D8"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185122,10 +185122,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -88.9 0)
+			(pin bidirectional line
+				(at -10.16 -88.9 0)
 				(length 2.54)
-				(name ""
+				(name "D6"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185140,10 +185140,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -91.44 0)
+			(pin bidirectional line
+				(at -10.16 -91.44 0)
 				(length 2.54)
-				(name ""
+				(name "D4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185158,10 +185158,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -93.98 0)
+			(pin bidirectional line
+				(at -10.16 -93.98 0)
 				(length 2.54)
-				(name ""
+				(name "D2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185176,10 +185176,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -96.52 0)
+			(pin bidirectional line
+				(at -10.16 -96.52 0)
 				(length 2.54)
-				(name ""
+				(name "D0"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185194,10 +185194,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -99.06 0)
+			(pin power_in line
+				(at -10.16 -99.06 0)
 				(length 2.54)
-				(name ""
+				(name "GND"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185212,8 +185212,8 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -101.6 0)
+			(pin passive line
+				(at -10.16 -101.6 0)
 				(length 2.54)
 				(name ""
 					(effects
@@ -185230,10 +185230,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -104.14 0)
+			(pin power_in line
+				(at -10.16 -104.14 0)
 				(length 2.54)
-				(name ""
+				(name "-12V"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185248,10 +185248,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -106.68 0)
+			(pin power_in line
+				(at -10.16 -106.68 0)
 				(length 2.54)
-				(name ""
+				(name "+5V"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185266,10 +185266,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -109.22 0)
+			(pin power_in line
+				(at -10.16 -109.22 0)
 				(length 2.54)
-				(name ""
+				(name "+5V"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185284,10 +185284,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -3.81 -111.76 0)
+			(pin power_in line
+				(at -10.16 -111.76 0)
 				(length 2.54)
-				(name ""
+				(name "GND"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185302,10 +185302,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -5.08 180)
+			(pin power_in line
+				(at 10.16 -5.08 180)
 				(length 2.54)
-				(name ""
+				(name "GND"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185320,10 +185320,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -7.62 180)
+			(pin power_in line
+				(at 10.16 -7.62 180)
 				(length 2.54)
-				(name ""
+				(name "+5V"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185338,10 +185338,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -10.16 180)
+			(pin power_in line
+				(at 10.16 -10.16 180)
 				(length 2.54)
-				(name ""
+				(name "+5V"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185356,10 +185356,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -12.7 180)
+			(pin power_in line
+				(at 10.16 -12.7 180)
 				(length 2.54)
-				(name ""
+				(name "+12V"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185374,8 +185374,8 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -15.24 180)
+			(pin passive line
+				(at 10.16 -15.24 180)
 				(length 2.54)
 				(name ""
 					(effects
@@ -185392,10 +185392,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -17.78 180)
+			(pin power_in line
+				(at 10.16 -17.78 180)
 				(length 2.54)
-				(name ""
+				(name "GND"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185410,10 +185410,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -20.32 180)
+			(pin open_collector line
+				(at 10.16 -20.32 180)
 				(length 2.54)
-				(name ""
+				(name "INIT\\"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185428,10 +185428,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -22.86 180)
+			(pin input line
+				(at 10.16 -22.86 180)
 				(length 2.54)
-				(name ""
+				(name "BPRO\\"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185446,10 +185446,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -25.4 180)
+			(pin input line
+				(at 10.16 -25.4 180)
 				(length 2.54)
-				(name ""
+				(name "BREQ\\"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185464,10 +185464,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -27.94 180)
+			(pin input line
+				(at 10.16 -27.94 180)
 				(length 2.54)
-				(name ""
+				(name "MWTC\\"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185482,10 +185482,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -30.48 180)
+			(pin input line
+				(at 10.16 -30.48 180)
 				(length 2.54)
-				(name ""
+				(name "IOWC\\"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185500,10 +185500,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -33.02 180)
+			(pin open_collector line
+				(at 10.16 -33.02 180)
 				(length 2.54)
-				(name ""
+				(name "INH1\\"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185518,10 +185518,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -35.56 180)
+			(pin open_collector line
+				(at 10.16 -35.56 180)
 				(length 2.54)
-				(name ""
+				(name "INH2\\"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185536,10 +185536,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -38.1 180)
+			(pin input line
+				(at 10.16 -38.1 180)
 				(length 2.54)
-				(name ""
+				(name "ADR16\\"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185554,10 +185554,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -40.64 180)
+			(pin input line
+				(at 10.16 -40.64 180)
 				(length 2.54)
-				(name ""
+				(name "ADR17\\"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185572,10 +185572,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -43.18 180)
+			(pin input line
+				(at 10.16 -43.18 180)
 				(length 2.54)
-				(name ""
+				(name "ADR18\\"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185590,10 +185590,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -45.72 180)
+			(pin input line
+				(at 10.16 -45.72 180)
 				(length 2.54)
-				(name ""
+				(name "ADR19\\"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185608,10 +185608,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -48.26 180)
+			(pin open_collector line
+				(at 10.16 -48.26 180)
 				(length 2.54)
-				(name ""
+				(name "INT7\\"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185626,10 +185626,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -50.8 180)
+			(pin open_collector line
+				(at 10.16 -50.8 180)
 				(length 2.54)
-				(name ""
+				(name "INT5\\"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185644,10 +185644,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -53.34 180)
+			(pin open_collector line
+				(at 10.16 -53.34 180)
 				(length 2.54)
-				(name ""
+				(name "INT3\\"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185662,10 +185662,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -55.88 180)
+			(pin open_collector line
+				(at 10.16 -55.88 180)
 				(length 2.54)
-				(name ""
+				(name "INT1\\"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185680,10 +185680,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -58.42 180)
+			(pin input line
+				(at 10.16 -58.42 180)
 				(length 2.54)
-				(name ""
+				(name "ADR15"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185698,10 +185698,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -60.96 180)
+			(pin input line
+				(at 10.16 -60.96 180)
 				(length 2.54)
-				(name ""
+				(name "ADR13"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185716,10 +185716,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -63.5 180)
+			(pin input line
+				(at 10.16 -63.5 180)
 				(length 2.54)
-				(name ""
+				(name "ADR11"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185734,10 +185734,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -66.04 180)
+			(pin input line
+				(at 10.16 -66.04 180)
 				(length 2.54)
-				(name ""
+				(name "ADR9"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185752,10 +185752,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -68.58 180)
+			(pin input line
+				(at 10.16 -68.58 180)
 				(length 2.54)
-				(name ""
+				(name "ADR7"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185770,10 +185770,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -71.12 180)
+			(pin input line
+				(at 10.16 -71.12 180)
 				(length 2.54)
-				(name ""
+				(name "ADR5"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185788,10 +185788,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -73.66 180)
+			(pin input line
+				(at 10.16 -73.66 180)
 				(length 2.54)
-				(name ""
+				(name "ADR3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185806,10 +185806,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -76.2 180)
+			(pin input line
+				(at 10.16 -76.2 180)
 				(length 2.54)
-				(name ""
+				(name "ADR1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185824,10 +185824,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -78.74 180)
+			(pin bidirectional line
+				(at 10.16 -78.74 180)
 				(length 2.54)
-				(name ""
+				(name "D15"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185842,10 +185842,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -81.28 180)
+			(pin bidirectional line
+				(at 10.16 -81.28 180)
 				(length 2.54)
-				(name ""
+				(name "D13"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185860,10 +185860,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -83.82 180)
+			(pin bidirectional line
+				(at 10.16 -83.82 180)
 				(length 2.54)
-				(name ""
+				(name "D11"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185878,10 +185878,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -86.36 180)
+			(pin bidirectional line
+				(at 10.16 -86.36 180)
 				(length 2.54)
-				(name ""
+				(name "D9"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185896,10 +185896,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -88.9 180)
+			(pin bidirectional line
+				(at 10.16 -88.9 180)
 				(length 2.54)
-				(name ""
+				(name "D7"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185914,10 +185914,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -91.44 180)
+			(pin bidirectional line
+				(at 10.16 -91.44 180)
 				(length 2.54)
-				(name ""
+				(name "D5"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185932,10 +185932,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -93.98 180)
+			(pin bidirectional line
+				(at 10.16 -93.98 180)
 				(length 2.54)
-				(name ""
+				(name "D3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185950,10 +185950,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -96.52 180)
+			(pin bidirectional line
+				(at 10.16 -96.52 180)
 				(length 2.54)
-				(name ""
+				(name "D1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185968,10 +185968,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -99.06 180)
+			(pin power_in line
+				(at 10.16 -99.06 180)
 				(length 2.54)
-				(name ""
+				(name "GND"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -185986,8 +185986,8 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -101.6 180)
+			(pin passive line
+				(at 10.16 -101.6 180)
 				(length 2.54)
 				(name ""
 					(effects
@@ -186004,10 +186004,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -104.14 180)
+			(pin power_in line
+				(at 10.16 -104.14 180)
 				(length 2.54)
-				(name ""
+				(name "-12V"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -186022,10 +186022,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -106.68 180)
+			(pin power_in line
+				(at 10.16 -106.68 180)
 				(length 2.54)
-				(name ""
+				(name "+5V"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -186040,10 +186040,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -109.22 180)
+			(pin power_in line
+				(at 10.16 -109.22 180)
 				(length 2.54)
-				(name ""
+				(name "+5V"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -186058,10 +186058,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 3.81 -111.76 180)
+			(pin power_in line
+				(at 10.16 -111.76 180)
 				(length 2.54)
-				(name ""
+				(name "GND"
 					(effects
 						(font
 							(size 1.27 1.27)

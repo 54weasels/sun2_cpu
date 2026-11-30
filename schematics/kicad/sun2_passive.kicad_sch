@@ -2485,7 +2485,7 @@
 			(in_bom yes)
 			(on_board yes)
 			(property "Reference" "U"
-				(at 1.27 -2.286 0)
+				(at 1.27 -2.794 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -2493,7 +2493,7 @@
 				)
 			)
 			(property "Value" "7406"
-				(at 0 0 0)
+				(at 3.81 -7.112 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -2575,7 +2575,7 @@
 						)
 					)
 				)
-				(pin output inverted
+				(pin open_collector inverted
 					(at 6.35 -5.08 180)
 					(length 2.54)
 					(name ""
@@ -2625,7 +2625,7 @@
 						)
 					)
 				)
-				(pin output inverted
+				(pin open_collector inverted
 					(at 6.35 -5.08 180)
 					(length 2.54)
 					(name ""
@@ -2675,7 +2675,7 @@
 						)
 					)
 				)
-				(pin output inverted
+				(pin open_collector inverted
 					(at 6.35 -5.08 180)
 					(length 2.54)
 					(name ""
@@ -2725,7 +2725,7 @@
 						)
 					)
 				)
-				(pin output inverted
+				(pin open_collector inverted
 					(at 6.35 -5.08 180)
 					(length 2.54)
 					(name ""
@@ -2767,7 +2767,7 @@
 							)
 						)
 					)
-					(number "10"
+					(number "11"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2775,7 +2775,7 @@
 						)
 					)
 				)
-				(pin output inverted
+				(pin open_collector inverted
 					(at 6.35 -5.08 180)
 					(length 2.54)
 					(name ""
@@ -2785,7 +2785,7 @@
 							)
 						)
 					)
-					(number "11"
+					(number "10"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2817,7 +2817,7 @@
 							)
 						)
 					)
-					(number "12"
+					(number "13"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2825,7 +2825,7 @@
 						)
 					)
 				)
-				(pin output inverted
+				(pin open_collector inverted
 					(at 6.35 -5.08 180)
 					(length 2.54)
 					(name ""
@@ -2835,7 +2835,7 @@
 							)
 						)
 					)
-					(number "13"
+					(number "12"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2889,7 +2889,7 @@
 			(in_bom yes)
 			(on_board yes)
 			(property "Reference" "U"
-				(at 1.27 -2.286 0)
+				(at 1.27 -2.54 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -2897,7 +2897,7 @@
 				)
 			)
 			(property "Value" "7407"
-				(at 0 0 0)
+				(at 3.556 -7.366 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -2979,7 +2979,7 @@
 						)
 					)
 				)
-				(pin output line
+				(pin open_collector line
 					(at 6.35 -5.08 180)
 					(length 2.54)
 					(name ""
@@ -3029,7 +3029,7 @@
 						)
 					)
 				)
-				(pin output line
+				(pin open_collector line
 					(at 6.35 -5.08 180)
 					(length 2.54)
 					(name ""
@@ -3079,7 +3079,7 @@
 						)
 					)
 				)
-				(pin output line
+				(pin open_collector line
 					(at 6.35 -5.08 180)
 					(length 2.54)
 					(name ""
@@ -3129,7 +3129,7 @@
 						)
 					)
 				)
-				(pin output line
+				(pin open_collector line
 					(at 6.35 -5.08 180)
 					(length 2.54)
 					(name ""
@@ -3179,7 +3179,7 @@
 						)
 					)
 				)
-				(pin output line
+				(pin open_collector line
 					(at 6.35 -5.08 180)
 					(length 2.54)
 					(name ""
@@ -3229,7 +3229,7 @@
 						)
 					)
 				)
-				(pin output line
+				(pin open_collector line
 					(at 6.35 -5.08 180)
 					(length 2.54)
 					(name ""
