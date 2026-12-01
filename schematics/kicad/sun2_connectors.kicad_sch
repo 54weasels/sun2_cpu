@@ -14235,7 +14235,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/6536/3000%20Series%2C%20Four-Wall%20Header%20Drawing.pdf"
 			(at 30.48 55.88 0)
 			(effects
 				(font
@@ -14245,6 +14245,15 @@
 			)
 		)
 		(property "Description" "Generic connector, double row, 02x25, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 30.48 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Order Link" "https://www.digikey.com/en/products/detail/3m/D3433-5302-AR/1885947"
 			(at 30.48 55.88 0)
 			(effects
 				(font
@@ -14725,7 +14734,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/6536/3000%20Series%2C%20Four-Wall%20Header%20Drawing.pdf"
 			(at 30.48 147.32 0)
 			(effects
 				(font
@@ -14735,6 +14744,15 @@
 			)
 		)
 		(property "Description" "Generic connector, double row, 02x25, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 30.48 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Order Link" "https://www.digikey.com/en/products/detail/3m/D3433-5302-AR/1885947"
 			(at 30.48 147.32 0)
 			(effects
 				(font

@@ -28751,6 +28751,16 @@
 		)
 		(uuid "8b03e103-c717-49e5-968d-7abf93095068")
 	)
+	(label "AEN\\"
+		(at 72.39 209.55 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8b30463a-d11a-4a1a-9315-3d289115598a")
+	)
 	(label "GND"
 		(at 104.14 54.61 180)
 		(effects

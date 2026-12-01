@@ -1444,7 +1444,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Package_DIP:DIP-12_W7.62mm"
+			(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
 				(at 0 0 0)
 				(effects
 					(font
@@ -2118,6 +2118,205 @@
 					)
 					(fill
 						(type background)
+					)
+				)
+				(pin unspecified non_logic
+					(at 16.51 7.62 0)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified non_logic
+					(at 16.51 5.08 0)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:C_Polarized"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C_Polarized"
+				(at 0.635 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Polarized capacitor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "CP_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "C_Polarized_0_1"
+				(rectangle
+					(start -2.286 0.508)
+					(end 2.286 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 2.286) (xy -0.762 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 2.794) (xy -1.27 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 2.286 -0.508)
+					(end -2.286 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(symbol "C_Polarized_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
 					)
 				)
 			)
@@ -9771,6 +9970,12 @@
 		(uuid "4238e0fe-4264-47ea-aaba-1155562b1953")
 	)
 	(junction
+		(at 240.03 58.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "45570d85-93fd-4224-a8f8-0ba76177674b")
+	)
+	(junction
 		(at 124.46 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -10039,6 +10244,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "83c4deb3-4702-41f3-86ff-bf8025a64e79")
+	)
+	(junction
+		(at 240.03 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "84726501-d7c5-490c-a385-89dee53eb207")
 	)
 	(junction
 		(at 110.49 82.55)
@@ -10880,6 +11091,16 @@
 	)
 	(wire
 		(pts
+			(xy 232.41 58.42) (xy 240.03 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "423203ff-af41-415d-9c24-be12ec014b20")
+	)
+	(wire
+		(pts
 			(xy 168.91 116.84) (xy 179.07 116.84)
 		)
 		(stroke
@@ -11330,6 +11551,16 @@
 	)
 	(wire
 		(pts
+			(xy 232.41 66.04) (xy 240.03 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b8d1a98-0b76-459f-b03f-95d966adfbb4")
+	)
+	(wire
+		(pts
 			(xy 100.33 77.47) (xy 110.49 77.47)
 		)
 		(stroke
@@ -11527,6 +11758,16 @@
 			(type default)
 		)
 		(uuid "a295b2ae-76ed-4b9d-8bee-f9ba580556e1")
+	)
+	(wire
+		(pts
+			(xy 240.03 66.04) (xy 251.46 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2d15845-286e-4def-b12a-57a36d88e36a")
 	)
 	(wire
 		(pts
@@ -11787,6 +12028,16 @@
 			(type default)
 		)
 		(uuid "d4b14ecd-ba5a-44f1-92df-6aa2ec96cffe")
+	)
+	(wire
+		(pts
+			(xy 240.03 58.42) (xy 251.46 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d55f25fe-dc8a-4cc4-bbae-bf90db33c6cd")
 	)
 	(wire
 		(pts
@@ -12108,6 +12359,16 @@
 		)
 		(uuid "9988ed8c-37ef-4426-b28c-b5ee77ed7912")
 	)
+	(label "VCC"
+		(at 232.41 58.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a69d59a5-5f25-4fce-b109-fdd15be94e2d")
+	)
 	(label "GND"
 		(at 97.79 45.72 180)
 		(effects
@@ -12147,6 +12408,16 @@
 			(justify right bottom)
 		)
 		(uuid "cde93fe1-c883-488d-8472-9817e1beea38")
+	)
+	(label "GND"
+		(at 232.41 66.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d192114c-9450-4708-bd72-b278262e1d3c")
 	)
 	(label "GND"
 		(at 90.17 82.55 180)
@@ -14229,7 +14500,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-12_W7.62mm"
+		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
 			(at 113.03 33.02 0)
 			(effects
 				(font
@@ -14300,6 +14571,12 @@
 		)
 		(pin "9"
 			(uuid "41bd37e9-30c1-4fdb-b8ef-3d7a2853584e")
+		)
+		(pin "11"
+			(uuid "572916bc-7185-478a-8e06-d3c1f8760793")
+		)
+		(pin "3"
+			(uuid "9d307e73-b16f-49f4-a460-b29476d63c8e")
 		)
 		(instances
 			(project "sun2"
@@ -15778,7 +16055,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-12_W7.62mm"
+		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
 			(at 158.75 33.02 0)
 			(effects
 				(font
@@ -15849,6 +16126,12 @@
 		)
 		(pin "7"
 			(uuid "fa5fb928-81be-457c-b779-66bc20445dc0")
+		)
+		(pin "3"
+			(uuid "119f996b-f01a-45d9-adeb-7b9f70350531")
+		)
+		(pin "11"
+			(uuid "b0f396fc-d375-4509-bf83-fd82c102d399")
 		)
 		(instances
 			(project "sun2"
@@ -16504,6 +16787,76 @@
 			(project "sun2"
 				(path "/67ee2072-0b57-4a50-8537-b17b5f651e89/8f1c8a72-97e7-46bf-a4c9-b87b7a1a1f7c"
 					(reference "X28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Polarized")
+		(at 251.46 62.23 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b16051f1-189e-49e9-ae58-cf2b7e6fccb8")
+		(property "Reference" "C2"
+			(at 255.27 60.0709 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF"
+			(at 255.27 62.6109 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 252.4252 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 251.46 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Polarized capacitor"
+			(at 251.46 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "a4ba2b74-2dad-444d-aae1-99c68cf398cf")
+		)
+		(pin "1"
+			(uuid "2a4f8577-1ed5-462f-ad4b-30a46f9857f2")
+		)
+		(instances
+			(project "sun2"
+				(path "/67ee2072-0b57-4a50-8537-b17b5f651e89/8f1c8a72-97e7-46bf-a4c9-b87b7a1a1f7c"
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -18401,6 +18754,76 @@
 				(path "/67ee2072-0b57-4a50-8537-b17b5f651e89/8f1c8a72-97e7-46bf-a4c9-b87b7a1a1f7c"
 					(reference "U101")
 					(unit 5)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Polarized")
+		(at 240.03 62.23 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f63a0157-65e9-4496-a79e-86cc7cc0dcf2")
+		(property "Reference" "C1"
+			(at 243.84 60.0709 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF"
+			(at 243.84 62.6109 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 240.9952 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 240.03 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Polarized capacitor"
+			(at 240.03 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "c3d25cf6-0bf5-427b-8db2-374465f7c3dc")
+		)
+		(pin "1"
+			(uuid "4fb16459-71a8-45e0-9b77-2a6ea56c385c")
+		)
+		(instances
+			(project ""
+				(path "/67ee2072-0b57-4a50-8537-b17b5f651e89/8f1c8a72-97e7-46bf-a4c9-b87b7a1a1f7c"
+					(reference "C1")
+					(unit 1)
 				)
 			)
 		)

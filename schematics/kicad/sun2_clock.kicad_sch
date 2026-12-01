@@ -38855,7 +38855,7 @@
 				)
 			)
 		)
-		(property "Value" "20Mhz"
+		(property "Value" "19.6608Mhz"
 			(at 41.91 32.9498 0)
 			(effects
 				(font
@@ -38872,7 +38872,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "http://cdn-reichelt.de/documents/datenblatt/B400/OSZI.pdf"
+		(property "Datasheet" "https://media.digikey.com/pdf/Data%20Sheets/ECS%20PDFs/ECS-100_Series.pdf"
 			(at 27.94 36.83 0)
 			(effects
 				(font
@@ -38890,7 +38890,7 @@
 				(hide yes)
 			)
 		)
-		(property "Order Link" "https://www.digikey.com/en/products/detail/cts-frequency-controls/MXO45-3C-20M000000/1801893"
+		(property "Order Link" "https://www.digikey.com/en/products/detail/ecs-inc/ECS-100A-196-6/109981"
 			(at 30.48 36.83 0)
 			(effects
 				(font

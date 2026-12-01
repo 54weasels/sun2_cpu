@@ -8628,7 +8628,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Package_DIP:DIP-16_W7.62mm"
+			(property "Footprint" "Package_DIP:DIP-20_W7.62mm"
 				(at 0 0 0)
 				(effects
 					(font
@@ -69498,7 +69498,7 @@
 			)
 		)
 	)
-	(global_label "P.FC2"
+	(global_label "P.FC1"
 		(shape input)
 		(at 147.32 167.64 180)
 		(fields_autoplaced yes)
@@ -69828,7 +69828,7 @@
 			)
 		)
 	)
-	(global_label "P.FC1"
+	(global_label "P.FC0"
 		(shape input)
 		(at 147.32 165.1 180)
 		(fields_autoplaced yes)
@@ -70162,7 +70162,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-16_W7.62mm"
+		(property "Footprint" "Package_DIP:DIP-20_W7.62mm"
 			(at 154.94 96.52 0)
 			(effects
 				(font
@@ -70498,7 +70498,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-16_W7.62mm"
+		(property "Footprint" "Package_DIP:DIP-20_W7.62mm"
 			(at 312.42 137.16 0)
 			(effects
 				(font
@@ -70985,7 +70985,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-16_W7.62mm"
+		(property "Footprint" "Package_DIP:DIP-20_W7.62mm"
 			(at 264.16 95.25 0)
 			(effects
 				(font
@@ -71579,7 +71579,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-16_W7.62mm"
+		(property "Footprint" "Package_DIP:DIP-20_W7.62mm"
 			(at 264.16 137.16 0)
 			(effects
 				(font
@@ -72307,7 +72307,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-16_W7.62mm"
+		(property "Footprint" "Package_DIP:DIP-20_W7.62mm"
 			(at 312.42 95.25 0)
 			(effects
 				(font
