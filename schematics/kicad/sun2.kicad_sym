@@ -37055,7 +37055,7 @@
 					)
 				)
 			)
-			(pin output line
+			(pin bidirectional line
 				(at -1.27 -48.26 90)
 				(length 2.54)
 				(name "D0"
@@ -37073,7 +37073,7 @@
 					)
 				)
 			)
-			(pin output line
+			(pin bidirectional line
 				(at 1.27 -48.26 90)
 				(length 2.54)
 				(name "D1"
@@ -37091,7 +37091,7 @@
 					)
 				)
 			)
-			(pin output line
+			(pin bidirectional line
 				(at 3.81 -48.26 90)
 				(length 2.54)
 				(name "D2"
@@ -37109,7 +37109,7 @@
 					)
 				)
 			)
-			(pin output line
+			(pin bidirectional line
 				(at 6.35 -48.26 90)
 				(length 2.54)
 				(name "D3"
@@ -55662,7 +55662,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "U"
-			(at 1.27 -2.286 0)
+			(at 1.27 -2.794 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -55670,7 +55670,7 @@
 			)
 		)
 		(property "Value" "74F04"
-			(at 0 0 0)
+			(at 4.064 -7.112 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -127740,7 +127740,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 8.89 -3.81 180)
 				(length 2.54)
 				(name "FOUT"
@@ -185410,7 +185410,7 @@
 					)
 				)
 			)
-			(pin open_collector line
+			(pin bidirectional line
 				(at 10.16 -20.32 180)
 				(length 2.54)
 				(name "INIT\\"
@@ -233606,10 +233606,10 @@
 					)
 				)
 			)
-			(pin output inverted
+			(pin bidirectional inverted
 				(at 8.89 -3.81 180)
 				(length 2.54)
-				(name "O0"
+				(name "I/O0"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -233624,10 +233624,10 @@
 					)
 				)
 			)
-			(pin output inverted
+			(pin bidirectional inverted
 				(at 8.89 -6.35 180)
 				(length 2.54)
-				(name "O1"
+				(name "I/O1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -233714,10 +233714,10 @@
 					)
 				)
 			)
-			(pin output inverted
+			(pin bidirectional inverted
 				(at 8.89 -19.05 180)
 				(length 2.54)
-				(name "O2"
+				(name "I/O2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -233732,10 +233732,10 @@
 					)
 				)
 			)
-			(pin output inverted
+			(pin bidirectional inverted
 				(at 8.89 -21.59 180)
 				(length 2.54)
-				(name "O3"
+				(name "I/O3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -234082,10 +234082,10 @@
 					)
 				)
 			)
-			(pin output inverted
+			(pin bidirectional inverted
 				(at 7.62 -5.08 180)
 				(length 2.54)
-				(name "O1"
+				(name "I/O1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -234100,10 +234100,10 @@
 					)
 				)
 			)
-			(pin output inverted
+			(pin bidirectional inverted
 				(at 7.62 -7.62 180)
 				(length 2.54)
-				(name "O2"
+				(name "I/O2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -234118,10 +234118,10 @@
 					)
 				)
 			)
-			(pin output inverted
+			(pin bidirectional inverted
 				(at 7.62 -10.16 180)
 				(length 2.54)
-				(name "O3"
+				(name "I/O3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -234136,10 +234136,10 @@
 					)
 				)
 			)
-			(pin output inverted
+			(pin bidirectional inverted
 				(at 7.62 -12.7 180)
 				(length 2.54)
-				(name "O4"
+				(name "I/O4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -234154,10 +234154,10 @@
 					)
 				)
 			)
-			(pin output inverted
+			(pin bidirectional inverted
 				(at 7.62 -15.24 180)
 				(length 2.54)
-				(name "O5"
+				(name "I/O5"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -234172,10 +234172,10 @@
 					)
 				)
 			)
-			(pin output inverted
+			(pin bidirectional inverted
 				(at 7.62 -17.78 180)
 				(length 2.54)
-				(name "O6"
+				(name "I/O6"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -234190,10 +234190,10 @@
 					)
 				)
 			)
-			(pin output inverted
+			(pin bidirectional inverted
 				(at 7.62 -20.32 180)
 				(length 2.54)
-				(name "O7"
+				(name "I/O7"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -234208,10 +234208,10 @@
 					)
 				)
 			)
-			(pin output inverted
+			(pin bidirectional inverted
 				(at 7.62 -22.86 180)
 				(length 2.54)
-				(name "O8"
+				(name "I/O8"
 					(effects
 						(font
 							(size 1.27 1.27)

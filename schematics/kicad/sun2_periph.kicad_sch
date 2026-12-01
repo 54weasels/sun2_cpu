@@ -8848,7 +8848,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin output line
 					(at 8.89 -3.81 180)
 					(length 2.54)
 					(name "FOUT"
@@ -64959,10 +64959,10 @@
 						)
 					)
 				)
-				(pin output inverted
+				(pin bidirectional inverted
 					(at 8.89 -3.81 180)
 					(length 2.54)
-					(name "O0"
+					(name "I/O0"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -64977,10 +64977,10 @@
 						)
 					)
 				)
-				(pin output inverted
+				(pin bidirectional inverted
 					(at 8.89 -6.35 180)
 					(length 2.54)
-					(name "O1"
+					(name "I/O1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -65067,10 +65067,10 @@
 						)
 					)
 				)
-				(pin output inverted
+				(pin bidirectional inverted
 					(at 8.89 -19.05 180)
 					(length 2.54)
-					(name "O2"
+					(name "I/O2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -65085,10 +65085,10 @@
 						)
 					)
 				)
-				(pin output inverted
+				(pin bidirectional inverted
 					(at 8.89 -21.59 180)
 					(length 2.54)
-					(name "O3"
+					(name "I/O3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -65124,6 +65124,16 @@
 			)
 			(embedded_fonts no)
 		)
+	)
+	(text "MAS, MDS and X400\nonly apply to DCP\nwhich is omitted"
+		(exclude_from_sim no)
+		(at 74.422 159.512 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "20ab9c93-7ce7-43e0-9cd1-a42b3428256e")
 	)
 	(junction
 		(at 129.54 31.75)
@@ -65292,6 +65302,14 @@
 		(uuid "4d8dd256-bbbf-4420-8eb9-7467d2f62120")
 	)
 	(no_connect
+		(at 57.15 156.21)
+		(uuid "5743ec96-457d-4e2d-860b-8a6ab6d5f01a")
+	)
+	(no_connect
+		(at 57.15 151.13)
+		(uuid "63c746d8-18e0-4646-bbd4-eb71498438fe")
+	)
+	(no_connect
 		(at 120.65 179.07)
 		(uuid "687b3ca0-6658-41b2-9192-955061c4d2e8")
 	)
@@ -65302,6 +65320,10 @@
 	(no_connect
 		(at 58.42 73.66)
 		(uuid "76520ad6-1485-4032-bedd-5106a75dc4b6")
+	)
+	(no_connect
+		(at 57.15 158.75)
+		(uuid "790bac80-0815-4e56-a810-298d4fb474d3")
 	)
 	(no_connect
 		(at 218.44 43.18)

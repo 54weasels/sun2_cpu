@@ -5441,7 +5441,7 @@
 						)
 					)
 				)
-				(pin open_collector line
+				(pin bidirectional line
 					(at 10.16 -20.32 180)
 					(length 2.54)
 					(name "INIT\\"
@@ -6739,6 +6739,10 @@
 		(uuid "0f98b464-fe7c-439b-9568-9922708999b8")
 	)
 	(no_connect
+		(at 163.83 54.61)
+		(uuid "185589f1-5b6c-4b79-8a30-a16fe3f129da")
+	)
+	(no_connect
 		(at 25.4 45.72)
 		(uuid "19ece024-6c79-4088-91ed-8f5d284a723c")
 	)
@@ -6795,6 +6799,10 @@
 		(uuid "764e966f-07d4-4bda-a42c-cd7207ebc2f5")
 	)
 	(no_connect
+		(at 184.15 52.07)
+		(uuid "77b01f75-7c30-45e7-adc2-3c566d4b16f1")
+	)
+	(no_connect
 		(at 25.4 25.4)
 		(uuid "7a1bcdb7-2cd0-438f-a043-f0218268f7e7")
 	)
@@ -6813,6 +6821,10 @@
 	(no_connect
 		(at 25.4 63.5)
 		(uuid "91d73240-d1e2-4ec1-91e9-4cb7f29051c7")
+	)
+	(no_connect
+		(at 184.15 54.61)
+		(uuid "93825408-1273-4a7c-94cd-8daadcf1b9ec")
 	)
 	(no_connect
 		(at 25.4 68.58)

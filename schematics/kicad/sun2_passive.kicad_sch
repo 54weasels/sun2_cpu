@@ -1429,7 +1429,7 @@
 			(in_bom yes)
 			(on_board yes)
 			(property "Reference" "U"
-				(at 0 1.27 0)
+				(at -2.54 1.27 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -1444,7 +1444,7 @@
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "Package_DIP:DIP-12_W7.62mm"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1463,6 +1463,15 @@
 				)
 			)
 			(property "Description" "Dual 4-input NAND"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Order Link" "https://www.digikey.com/en/products/detail/texas-instruments/SN74LS20N/377790"
 				(at 0 0 0)
 				(effects
 					(font
@@ -5236,7 +5245,7 @@
 			(in_bom yes)
 			(on_board yes)
 			(property "Reference" "U"
-				(at 1.27 -2.286 0)
+				(at 1.27 -2.794 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -5244,7 +5253,7 @@
 				)
 			)
 			(property "Value" "74F04"
-				(at 0 0 0)
+				(at 4.064 -7.112 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -5518,7 +5527,7 @@
 							)
 						)
 					)
-					(number "10"
+					(number "11"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5536,7 +5545,7 @@
 							)
 						)
 					)
-					(number "11"
+					(number "10"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5568,7 +5577,7 @@
 							)
 						)
 					)
-					(number "12"
+					(number "13"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5586,7 +5595,7 @@
 							)
 						)
 					)
-					(number "13"
+					(number "12"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -8826,7 +8835,7 @@
 							)
 						)
 					)
-					(number ""
+					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -14220,7 +14229,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_DIP:DIP-12_W7.62mm"
 			(at 113.03 33.02 0)
 			(effects
 				(font
@@ -14239,6 +14248,15 @@
 			)
 		)
 		(property "Description" "Dual 4-input NAND"
+			(at 113.03 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Order Link" "https://www.digikey.com/en/products/detail/texas-instruments/SN74LS20N/377790"
 			(at 113.03 33.02 0)
 			(effects
 				(font
@@ -17875,7 +17893,7 @@
 		(pin "7"
 			(uuid "4414a9df-07d1-4756-b592-3185fc9b5812")
 		)
-		(pin ""
+		(pin "1"
 			(uuid "2757cc63-9a59-45f4-99e8-443cf46f4312")
 		)
 		(pin "4"
