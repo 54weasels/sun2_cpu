@@ -70833,7 +70833,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TODO"
+		(property "Value" "10µF"
 			(at 209.55 154.2162 0)
 			(effects
 				(font
@@ -70842,7 +70842,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
 			(at 207.01 154.94 0)
 			(effects
 				(font
@@ -71381,7 +71381,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 			(at 231.14 125.73 0)
 			(effects
 				(font
@@ -71448,7 +71448,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 			(at 156.21 148.59 0)
 			(effects
 				(font
@@ -71858,7 +71858,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 264.16 116.84 0)
 			(effects
 				(font
@@ -72363,7 +72363,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 			(at 156.21 158.75 0)
 			(effects
 				(font
@@ -72430,7 +72430,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 			(at 151.13 153.67 0)
 			(effects
 				(font
@@ -72497,7 +72497,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 			(at 226.06 110.49 0)
 			(effects
 				(font
@@ -72808,7 +72808,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TODO"
+		(property "Value" "10µF"
 			(at 134.62 187.2362 0)
 			(effects
 				(font
@@ -72817,7 +72817,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
 			(at 132.08 187.96 0)
 			(effects
 				(font
@@ -73062,7 +73062,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 			(at 226.06 120.65 0)
 			(effects
 				(font
@@ -73122,7 +73122,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TODO"
+		(property "Value" "10µF"
 			(at 88.138 182.372 0)
 			(effects
 				(font
@@ -73131,7 +73131,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
 			(at 95.25 181.61 0)
 			(effects
 				(font
@@ -73198,7 +73198,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 			(at 231.14 115.57 0)
 			(effects
 				(font
@@ -73489,7 +73489,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 269.24 121.92 0)
 			(effects
 				(font
@@ -74153,7 +74153,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TODO"
+		(property "Value" "10µF"
 			(at 164.338 149.352 0)
 			(effects
 				(font
@@ -74162,7 +74162,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
 			(at 171.45 148.59 0)
 			(effects
 				(font
@@ -74295,7 +74295,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 			(at 151.13 143.51 0)
 			(effects
 				(font

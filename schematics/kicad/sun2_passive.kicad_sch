@@ -2120,7 +2120,7 @@
 						(type background)
 					)
 				)
-				(pin unspecified non_logic
+				(pin no_connect non_logic
 					(at 16.51 7.62 0)
 					(length 2.54)
 					(hide yes)
@@ -2139,7 +2139,7 @@
 						)
 					)
 				)
-				(pin unspecified non_logic
+				(pin no_connect non_logic
 					(at 16.51 5.08 0)
 					(length 2.54)
 					(hide yes)
@@ -16820,7 +16820,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
 			(at 252.4252 66.04 0)
 			(effects
 				(font
@@ -18786,7 +18786,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
 			(at 240.9952 66.04 0)
 			(effects
 				(font

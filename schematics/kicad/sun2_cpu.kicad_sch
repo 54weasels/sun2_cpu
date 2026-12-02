@@ -704,7 +704,7 @@
 						(type background)
 					)
 				)
-				(pin unspecified non_logic
+				(pin no_connect non_logic
 					(at 16.51 7.62 0)
 					(length 2.54)
 					(hide yes)
@@ -723,7 +723,7 @@
 						)
 					)
 				)
-				(pin unspecified non_logic
+				(pin no_connect non_logic
 					(at 16.51 5.08 0)
 					(length 2.54)
 					(hide yes)
@@ -745,7 +745,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:C"
+		(symbol "Device:C_Polarized"
 			(pin_numbers
 				(hide yes)
 			)
@@ -764,7 +764,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "C"
+			(property "Value" "C_Polarized"
 				(at 0.635 -2.54 0)
 				(effects
 					(font
@@ -791,7 +791,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "Unpolarized capacitor"
+			(property "Description" "Polarized capacitor"
 				(at 0 0 0)
 				(effects
 					(font
@@ -809,7 +809,7 @@
 					(hide yes)
 				)
 			)
-			(property "ki_fp_filters" "C_*"
+			(property "ki_fp_filters" "CP_*"
 				(at 0 0 0)
 				(effects
 					(font
@@ -818,13 +818,12 @@
 					(hide yes)
 				)
 			)
-			(symbol "C_0_1"
-				(polyline
-					(pts
-						(xy -2.032 0.762) (xy 2.032 0.762)
-					)
+			(symbol "C_Polarized_0_1"
+				(rectangle
+					(start -2.286 0.508)
+					(end 2.286 1.016)
 					(stroke
-						(width 0.508)
+						(width 0)
 						(type default)
 					)
 					(fill
@@ -833,18 +832,41 @@
 				)
 				(polyline
 					(pts
-						(xy -2.032 -0.762) (xy 2.032 -0.762)
+						(xy -1.778 2.286) (xy -0.762 2.286)
 					)
 					(stroke
-						(width 0.508)
+						(width 0)
 						(type default)
 					)
 					(fill
 						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 2.794) (xy -1.27 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 2.286 -0.508)
+					(end -2.286 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
 					)
 				)
 			)
-			(symbol "C_1_1"
+			(symbol "C_Polarized_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 2.794)
@@ -13841,7 +13863,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 52.324 38.354 90)
 			(effects
 				(font
@@ -14023,7 +14045,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 36.576 30.734 90)
 			(effects
 				(font
@@ -16766,7 +16788,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "Device:C_Polarized")
 		(at 46.99 50.8 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -16776,7 +16798,7 @@
 		(fields_autoplaced yes)
 		(uuid "d469aa0c-460b-4616-b424-14e8317aa2e5")
 		(property "Reference" "C100"
-			(at 50.8 49.5299 0)
+			(at 50.8 48.6409 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16784,8 +16806,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
-			(at 50.8 52.0699 0)
+		(property "Value" "TODO"
+			(at 50.8 51.1809 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16793,7 +16815,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
 			(at 47.9552 54.61 0)
 			(effects
 				(font
@@ -16811,7 +16833,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "Polarized capacitor"
 			(at 46.99 50.8 0)
 			(effects
 				(font
@@ -17061,7 +17083,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 36.576 51.054 90)
 			(effects
 				(font
@@ -17130,7 +17152,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 42.164 40.894 90)
 			(effects
 				(font
